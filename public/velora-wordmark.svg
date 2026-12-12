@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 157 32" role="img" aria-labelledby="title">
+  <title id="title">VELORA</title>
+  <path fill="#376e96" d="M1 4h6l6.6 16.4L21 4h5.2L16 28h-5.3z"/>
+  <g fill="none" stroke="#14232e" stroke-width="3.35" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M49 5H34v22h15M35 16h12M60 5v22h15"/>
+    <ellipse cx="91" cy="16" rx="10" ry="11"/>
+    <path d="M111 27V5h8.5a6.1 6.1 0 0 1 0 12.2H112m7 0 7 9.8m8 0 10.1-22L154 27m-16-7h11"/>
+  </g>
+</svg>
